@@ -1,0 +1,55 @@
+{
+  "units": {
+    "slope": "0.1°（tenths of degree）",
+    "wind": "0.1 m/s",
+    "vis": "0.1 km",
+    "elev": "m",
+    "snow": "cm",
+    "hardness": "0–100 整数",
+    "wind_dir": "度（0–359；气象约定：风吹来的方向，0°=正北）"
+  },
+  "risk": {
+    "high": {
+      "wind_min": 120,
+      "vis_max": 8,
+      "snow_below": 20,
+      "hardness_min": 85,
+      "steep_slope_min": 220,
+      "steep_snow_below": 30
+    },
+    "watch": {
+      "wind_min": 90,
+      "vis_max": 12,
+      "snow_below": 30,
+      "hardness_min": 78,
+      "hardness_max": 30,
+      "slope_min": 200
+    }
+  },
+  "groom": {
+    "hardness_min": 78,
+    "snow_below": 25
+  },
+  "verdict": {
+    "max_watch": 4,
+    "max_groom": 2,
+    "min_mean_snow_tenths": 300
+  },
+  "difficulty": {
+    "intermediate_at": 120,
+    "advanced_at": 180,
+    "expert_at": 240
+  },
+  "wind_names": [
+    "北",
+    "东北",
+    "东",
+    "东南",
+    "南",
+    "西南",
+    "西",
+    "西北"
+  ],
+  "wind_name_offset": 22.5,
+  "wind_name_step": 45
+}

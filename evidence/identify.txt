@@ -1,0 +1,60 @@
+{
+  "brief": "cd6aec1f503ad22e46556b45c5094bfc2f3867bbe33d5acb000629be9c78c44c",
+  "data": "119b36dfdc4c223abaf7c302cf2e1f425073adaaf8acca293a8ec6066a04e6fd",
+  "key": "ad684369ebb7ad3addb3fcf8cdf83c9da22e621e43c2bac1922dc52ae6affd2a"
+}
+..\clawhunt-10014 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-10047 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-10718 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-10852 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-10964 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-11223 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-11272 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-11296 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-11300 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-11345 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-11679 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-12265 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-12267 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-12268 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-12269 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-12271 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-12272 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-12274 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-12275 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-12277 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-12278 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-12309 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-12870 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-22411 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-22429 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-22510 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-22519 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-22800 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-22836 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-22908 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-22980 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-23040 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-23080 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-23100 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-23140 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-23180 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-23220 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-23240 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-23256 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-23262 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-23266 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-2630 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-2816 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-8246 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-8247 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-8248 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-8249 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-8250 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-8251 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-8252 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-8253 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-8254 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-8255 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-8439 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv
+..\clawhunt-9836 结构不匹配，跳过： 需要 brief.md 与 input/data/{meta,trails,segments,rules}.json、readings.csv

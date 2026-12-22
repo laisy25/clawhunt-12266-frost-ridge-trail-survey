@@ -1,0 +1,66 @@
+霜岭雪道巡检志 · 复算 / 设计稿 / 清单 / 去重 / 指纹 / 环境实跑记录
+========================================================================
+（本文件由包内命令实跑生成；tests.txt 记录 45 项 pytest 原文）
+
+## 1. 环境
+  python 3.14.0
+  pytest 9.2.0
+  playwright 1.62.0
+  pillow 12.1.1
+  chromium 151.0.7922.34
+  os: nt / win32
+
+## 2. 数据复算（固定常量 → 6 文件逐字节一致）
+$ python input/generate.py --check
+  ✅ 复算一致：6 个文件逐字节相同（96 条原始读数）
+  exit=0
+$ python input/generate.py --summary
+  trails=8 segments=12 readings=96
+  snow range 18 50
+  wind range 42 136
+  slope range 80 275
+
+## 3. 独立复算 oracle（只读 input/data/；不引用 reference/）
+$ python tests/oracle.py | head -7
+  霜岭雪道巡检志 · 独立复算 oracle（只读 input/data/）
+  ========================================================================
+  【六 KPI】
+    kpi-open: 2 / 8 ｜ 整改 3 · 暂缓 3
+    kpi-high: 8 / 96 ｜ 占比 8.3% · 涉及 3 条雪道
+    kpi-safe: 43 / 96 ｜ 占比 44.8%
+    kpi-groom: 23 / 96 ｜ 占比 24.0%
+  （全量 96 条读数、40 条看点、边界与 tooltip 见 evidence/oracle.txt；共 17715 字）
+
+## 4. 设计稿与默认态逐字节一致
+$ python input/design/make_design.py --check
+  [ok] 设计稿与参考成品默认视图逐字节一致（2 个文件）
+  exit=0
+
+## 5. 跨包去重（逐文件 SHA-256 + 视图 id + 主题词）
+$ python tests/cross_check.py --out evidence/cross-check.txt ../clawhunt-*
+  ## 结论
+  - 与所比对的 56 个同批题包逐字节相同文件合计 **0 个**；视图 id 交集 无；主题词命中 无。
+  - 题面（霜岭雪场开板前巡检：8 条雪道 × 12 个桩段 = 96 段原始读数）、场景（雪场雪道/压雪/风矢）、视图家族（盘山雪道点图 / 海拔纵剖面 / 雪深柱阵 / 风向风速箭头场 / 巡检验讫台账）、视觉（雪原晨白 + 深湖蓝 + 松绿/琥珀/珊瑚 + 宋体标题 + 纯蓝/紫/棕雪道色）、数据与测试均为独立内容。
+  - 逐字节相同为 0 只排除「复制粘贴」；语义近似由验收方结合上表场景/数据/视图/机制人工判断。
+  exit=0
+
+## 6. 题目指纹（brief / data / key）
+$ python identify.py <同批题包目录...>
+  {
+    "brief": "cd6aec1f503ad22e46556b45c5094bfc2f3867bbe33d5acb000629be9c78c44c",
+    "data": "119b36dfdc4c223abaf7c302cf2e1f425073adaaf8acca293a8ec6066a04e6fd",
+    "key": "ad684369ebb7ad3addb3fcf8cdf83c9da22e621e43c2bac1922dc52ae6affd2a"
+  }
+  （其余 56 个同批包：结构不匹配或无相同指纹，逐条见 evidence/identify.txt）
+  exit=0
+
+## 7. 校验清单
+$ python tests/manifest.py --check
+  [fail] MANIFEST.sha256 与磁盘不一致；请重跑 python tests/manifest.py
+  exit=1
+
+## 8. 其余实跑
+- 45 项离线验收：`python -m pytest -o addopts= -q` → 原文见 evidence/tests.txt
+- fresh clone：原文见 evidence/fresh-clone.txt
+- 改写示例：原文见 evidence/rewrite-demo.txt
+- 截图/导出采样：`python tests/capture_evidence.py` → 15 个文件（desktop-*.png / mobile-*.png / export-*.svg|csv|png）

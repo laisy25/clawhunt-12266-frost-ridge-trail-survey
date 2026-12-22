@@ -1,0 +1,212 @@
+霜岭雪道巡检志 · 独立复算 oracle（只读 input/data/；不引用 reference/）
+========================================================================
+【六 KPI】
+  kpi-open: 2 / 8 ｜ 整改 3 · 暂缓 3
+  kpi-high: 8 / 96 ｜ 占比 8.3% · 涉及 3 条雪道
+  kpi-safe: 43 / 96 ｜ 占比 44.8%
+  kpi-groom: 23 / 96 ｜ 占比 24.0%
+  kpi-snow: 36.5 cm ｜ 最浅 鹰嘴崖 S2 · 18 cm
+  kpi-wind: 13.6 m/s ｜ 鹰嘴崖 S4 · 西南风
+
+【8 条雪道（t1→t8；安全率排名并列同名次、后续跳号）】
+  t1 白桦径: 判定=可开放 安全率=83.3% 第1 风险 H0/W2/S10 压雪=2 均雪=40.3cm 均硬=63.8 均坡=14.5° 均风=6.6m/s 最大坡=17.7°(s4) 最大风=8.1m/s(s5) 最浅=34cm(s10) 最深=48cm(s3) 难度=中级 关注段=s4 落差=310m
+  t2 云杉道: 判定=整改后可开放 安全率=50.0% 第3 风险 H0/W6/S6 压雪=3 均雪=38.3cm 均硬=65.6 均坡=18.4° 均风=6.5m/s 最大坡=21.8°(s4) 最大风=8.4m/s(s5) 最浅=34cm(s10) 最深=44cm(s4) 难度=高级 关注段=s3 落差=400m
+  t3 松针坡: 判定=可开放 安全率=83.3% 第1 风险 H0/W2/S10 压雪=2 均雪=42.4cm 均硬=66.2 均坡=14.0° 均风=5.8m/s 最大坡=17.2°(s4) 最大风=7.2m/s(s6) 最浅=36cm(s10) 最深=50cm(s3) 难度=中级 关注段=s3 落差=300m
+  t4 寒星道: 判定=暂缓开放 安全率=41.7% 第4 风险 H1/W6/S5 压雪=3 均雪=36.4cm 均硬=66.1 均坡=19.2° 均风=8.1m/s 最大坡=24.2°(s5) 最大风=12.0m/s(s5) 最浅=32cm(s7) 最深=42cm(s12) 难度=专家 关注段=s5 落差=420m
+  t5 雪狐径: 判定=整改后可开放 安全率=25.0% 第5 风险 H0/W9/S3 压雪=2 均雪=28.2cm 均硬=64.4 均坡=10.6° 均风=7.3m/s 最大坡=11.9°(s6) 最大风=9.4m/s(s9) 最浅=24cm(s1) 最深=32cm(s6) 难度=初级 关注段=s1 落差=225m
+  t6 鹰嘴崖: 判定=暂缓开放 安全率=25.0% 第5 风险 H5/W4/S3 压雪=5 均雪=33.7cm 均硬=72.4 均坡=21.7° 均风=8.4m/s 最大坡=27.5°(s4) 最大风=13.6m/s(s4) 最浅=18cm(s2) 最深=40cm(s9) 难度=专家 关注段=s2 落差=480m
+  t7 雾凇岭: 判定=暂缓开放 安全率=25.0% 第5 风险 H2/W7/S3 压雪=4 均雪=34.5cm 均硬=70.3 均坡=18.8° 均风=8.0m/s 最大坡=23.3°(s5) 最大风=12.1m/s(s5) 最浅=31cm(s5) 最深=38cm(s1) 难度=高级 关注段=s5 落差=410m
+  t8 极光道: 判定=整改后可开放 安全率=25.0% 第5 风险 H0/W9/S3 压雪=2 均雪=38.3cm 均硬=64.5 均坡=19.7° 均风=7.3m/s 最大坡=24.2°(s5) 最大风=9.4m/s(s9) 最浅=33cm(s10) 最深=44cm(s3) 难度=专家 关注段=s2 落差=430m
+
+【12 个桩段（s1→s12；八道均值 1 位小数；极值并列取雪道序小者）】
+  s1 0–100 m: 均海拔=1778.9m 均坡=14.1° 均雪=37.8cm 均风=5.2m/s H0/W1/S7 压雪=1 最陡=鹰嘴崖 18.8° 最浅=雪狐径 24cm
+  s2 100–200 m: 均海拔=1751.3m 均坡=16.5° 均雪=36.5cm 均风=6.0m/s H1/W2/S5 压雪=2 最陡=鹰嘴崖 21.8° 最浅=鹰嘴崖 18cm
+  s3 200–300 m: 均海拔=1719.4m 均坡=18.8° 均雪=39.5cm 均风=8.0m/s H0/W7/S1 压雪=4 最陡=鹰嘴崖 25.2° 最浅=雪狐径 28cm
+  s4 300–400 m: 均海拔=1683.5m 均坡=20.5° 均雪=38.6cm 均风=8.2m/s H1/W5/S2 压雪=2 最陡=鹰嘴崖 27.5° 最浅=雪狐径 30cm
+  s5 400–500 m: 均海拔=1646.0m 均坡=20.4° 均雪=37.4cm 均风=8.9m/s H3/W2/S3 压雪=2 最陡=鹰嘴崖 26.6° 最浅=鹰嘴崖 29cm
+  s6 500–600 m: 均海拔=1610.3m 均坡=18.8° 均雪=36.6cm 均风=7.7m/s H1/W5/S2 压雪=4 最陡=鹰嘴崖 24.2° 最浅=雪狐径 32cm
+  s7 600–700 m: 均海拔=1577.5m 均坡=17.2° 均雪=35.5cm 均风=7.6m/s H1/W3/S4 压雪=1 最陡=鹰嘴崖 21.8° 最浅=雪狐径 30cm
+  s8 700–800 m: 均海拔=1547.6m 均坡=15.9° 均雪=35.3cm 均风=6.8m/s H1/W5/S2 压雪=4 最陡=鹰嘴崖 19.8° 最浅=雪狐径 29cm
+  s9 800–900 m: 均海拔=1519.8m 均坡=15.4° 均雪=35.0cm 均风=7.7m/s H0/W5/S3 压雪=1 最陡=鹰嘴崖 18.8° 最浅=雪狐径 28cm
+  s10 900–1000 m: 均海拔=1492.0m 均坡=15.4° 均雪=34.3cm 均风=6.7m/s H0/W3/S5 压雪=0 最陡=鹰嘴崖 18.3° 最浅=雪狐径 27cm
+  s11 1000–1100 m: 均海拔=1464.1m 均坡=15.6° 均雪=34.9cm 均风=7.4m/s H0/W3/S5 压雪=1 最陡=云杉道 18.3° 最浅=雪狐径 26cm
+  s12 1100–1200 m: 均海拔=1435.0m 均坡=17.0° 均雪=36.9cm 均风=6.8m/s H0/W4/S4 压雪=1 最陡=极光道 20.8° 最浅=雪狐径 27cm
+
+【边界与并列锚点】
+  t4-s5: 坡=24.2° 雪深=34cm 硬度=82 风=12.0m/s 风向=160°(南风) 能见度=1.4km → 高风险｜压雪=是｜风速 12.0 m/s → 高风险（阈值含端点）
+  t7-s3: 坡=20.3° 雪深=34cm 硬度=80 风=11.9m/s 风向=265°(西风) 能见度=1.5km → 注意｜压雪=是｜风速 11.9 m/s → 注意（未达 12.0）
+  t7-s7: 坡=19.3° 雪深=35cm 硬度=68 风=7.2m/s 风向=260°(西风) 能见度=0.8km → 高风险｜压雪=否｜能见度 0.8 km → 高风险（≤0.8）
+  t7-s10: 坡=16.7° 雪深=34cm 硬度=60 风=6.1m/s 风向=310°(西北风) 能见度=0.9km → 注意｜压雪=否｜能见度 0.9 km → 注意（≤1.2）
+  t6-s2: 坡=21.8° 雪深=18cm 硬度=76 风=7.5m/s 风向=230°(西南风) 能见度=1.9km → 高风险｜压雪=是｜雪深 18 cm → 高风险 + 需压雪；最浅雪
+  t5-s8: 坡=10.8° 雪深=29cm 硬度=62 风=8.6m/s 风向=195°(南风) 能见度=1.2km → 注意｜压雪=否｜雪深 29 cm → 注意，不压雪
+  t5-s4: 坡=10.8° 雪深=30cm 硬度=67 风=6.0m/s 风向=200°(南风) 能见度=1.6km → 安全｜压雪=否｜雪深 30 cm → 安全（30 不触发注意/压雪）
+  t6-s6: 坡=24.2° 雪深=32cm 硬度=87 风=7.9m/s 风向=210°(西南风) 能见度=1.6km → 高风险｜压雪=是｜硬度 87 → 高风险 + 需压雪
+  t2-s11: 坡=18.3° 雪深=35cm 硬度=84 风=6.0m/s 风向=68°(东风) 能见度=2.0km → 注意｜压雪=是｜硬度 84 → 注意 + 需压雪
+  t2-s8: 坡=16.7° 雪深=36cm 硬度=78 风=6.1m/s 风向=23°(东北风) 能见度=1.7km → 注意｜压雪=是｜硬度 78 → 注意 + 需压雪（阈值含端点）
+  t6-s5: 坡=26.6° 雪深=29cm 硬度=79 风=8.8m/s 风向=225°(西南风) 能见度=1.3km → 高风险｜压雪=是｜坡度 26.6° 且雪深 29 cm → 高风险（陡坡 + 薄雪）
+  t7-s4: 坡=22.3° 雪深=32cm 硬度=70 风=7.4m/s 风向=290°(西风) 能见度=1.4km → 注意｜压雪=否｜坡度 22.3° 但雪深 32 cm → 仅注意
+  t2-s2: 坡=18.3° 雪深=39cm 硬度=58 风=5.5m/s 风向=50°(东北风) 能见度=1.9km → 安全｜压雪=否｜坡度 18.3°、雪深 39 cm → 安全（<20.0）
+  t1-s3: 坡=16.7° 雪深=48cm 硬度=64 风=6.8m/s 风向=23°(东北风) 能见度=2.0km → 安全｜压雪=否｜风向 23° → 东北风
+  t1-s4: 坡=17.7° 雪深=46cm 硬度=79 风=7.4m/s 风向=22°(北风) 能见度=1.8km → 注意｜压雪=是｜风向 22° → 北风
+  t2-s3: 坡=20.8° 雪深=42cm 硬度=63 风=6.6m/s 风向=67°(东北风) 能见度=1.7km → 注意｜压雪=否｜风向 67° → 东北风
+  t2-s4: 坡=21.8° 雪深=44cm 硬度=67 风=7.9m/s 风向=68°(东风) 能见度=1.6km → 注意｜压雪=否｜风向 68° → 东风
+  t8-s2: 坡=18.8° 雪深=42cm 硬度=79 风=5.8m/s 风向=337°(西北风) 能见度=2.2km → 注意｜压雪=是｜风向 337° → 西北风
+  t8-s1: 坡=16.2° 雪深=40cm 硬度=56 风=5.0m/s 风向=338°(北风) 能见度=2.4km → 安全｜压雪=否｜风向 338° → 北风
+
+【并列/跳号】安全率：t1/t3 并列第 1；t2 第 3（跳号）；t4 第 4；t5/t6/t7/t8 并列第 5。
+【可开放】t1、t3（2/8）；整改：t2、t5、t8（3/8）；暂缓：t4、t6、t7（3/8）。
+【全场极值】最浅 t6-s2 18 cm；最大风速 t6-s4 13.6 m/s（西南风）；最陡 t6-s4 27.5°。
+
+【各视图 × 各雪道 看点（40 条，页面 insight 逐字核对）】
+  [trail] 白桦径（中级）判定「可开放」：安全率 83.3%，高风险 0 段、注意 2 段、需压雪 2 段；最陡 17.7°（S4），最大风速 8.1 m/s（S5）。全场可开放 2/8，高风险 8/96。
+  [trail] 云杉道（高级）判定「整改后可开放」：安全率 50.0%，高风险 0 段、注意 6 段、需压雪 3 段；最陡 21.8°（S4），最大风速 8.4 m/s（S5）。全场可开放 2/8，高风险 8/96。
+  [trail] 松针坡（中级）判定「可开放」：安全率 83.3%，高风险 0 段、注意 2 段、需压雪 2 段；最陡 17.2°（S4），最大风速 7.2 m/s（S6）。全场可开放 2/8，高风险 8/96。
+  [trail] 寒星道（专家）判定「暂缓开放」：安全率 41.7%，高风险 1 段、注意 6 段、需压雪 3 段；最陡 24.2°（S5），最大风速 12.0 m/s（S5）。全场可开放 2/8，高风险 8/96。
+  [trail] 雪狐径（初级）判定「整改后可开放」：安全率 25.0%，高风险 0 段、注意 9 段、需压雪 2 段；最陡 11.9°（S6），最大风速 9.4 m/s（S9）。全场可开放 2/8，高风险 8/96。
+  [trail] 鹰嘴崖（专家）判定「暂缓开放」：安全率 25.0%，高风险 5 段、注意 4 段、需压雪 5 段；最陡 27.5°（S4），最大风速 13.6 m/s（S4）。全场可开放 2/8，高风险 8/96。
+  [trail] 雾凇岭（高级）判定「暂缓开放」：安全率 25.0%，高风险 2 段、注意 7 段、需压雪 4 段；最陡 23.3°（S5），最大风速 12.1 m/s（S5）。全场可开放 2/8，高风险 8/96。
+  [trail] 极光道（专家）判定「整改后可开放」：安全率 25.0%，高风险 0 段、注意 9 段、需压雪 2 段；最陡 24.2°（S5），最大风速 9.4 m/s（S9）。全场可开放 2/8，高风险 8/96。
+  [profile] 白桦径纵剖面：起点 1750 m → 终点 1440 m，落差 310 m；平均坡度 14.5°、最大坡度 17.7°（S4）；平均雪深 40.3 cm，平均硬度 63.8。
+  [profile] 云杉道纵剖面：起点 1840 m → 终点 1440 m，落差 400 m；平均坡度 18.4°、最大坡度 21.8°（S4）；平均雪深 38.3 cm，平均硬度 65.6。
+  [profile] 松针坡纵剖面：起点 1700 m → 终点 1400 m，落差 300 m；平均坡度 14.0°、最大坡度 17.2°（S4）；平均雪深 42.4 cm，平均硬度 66.2。
+  [profile] 寒星道纵剖面：起点 1880 m → 终点 1460 m，落差 420 m；平均坡度 19.2°、最大坡度 24.2°（S5）；平均雪深 36.4 cm，平均硬度 66.1。
+  [profile] 雪狐径纵剖面：起点 1660 m → 终点 1435 m，落差 225 m；平均坡度 10.6°、最大坡度 11.9°（S6）；平均雪深 28.2 cm，平均硬度 64.4。
+  [profile] 鹰嘴崖纵剖面：起点 1900 m → 终点 1420 m，落差 480 m；平均坡度 21.7°、最大坡度 27.5°（S4）；平均雪深 33.7 cm，平均硬度 72.4。
+  [profile] 雾凇岭纵剖面：起点 1780 m → 终点 1370 m，落差 410 m；平均坡度 18.8°、最大坡度 23.3°（S5）；平均雪深 34.5 cm，平均硬度 70.3。
+  [profile] 极光道纵剖面：起点 1820 m → 终点 1390 m，落差 430 m；平均坡度 19.7°、最大坡度 24.2°（S5）；平均雪深 38.3 cm，平均硬度 64.5。
+  [pulse] 白桦径雪深柱阵：平均雪深 40.3 cm，最浅 34 cm（S10）、最深 48 cm（S3）；低于 20 cm 的桩段 0 段、低于 30 cm 的 0 段；需压雪 2 段。
+  [pulse] 云杉道雪深柱阵：平均雪深 38.3 cm，最浅 34 cm（S10）、最深 44 cm（S4）；低于 20 cm 的桩段 0 段、低于 30 cm 的 0 段；需压雪 3 段。
+  [pulse] 松针坡雪深柱阵：平均雪深 42.4 cm，最浅 36 cm（S10）、最深 50 cm（S3）；低于 20 cm 的桩段 0 段、低于 30 cm 的 0 段；需压雪 2 段。
+  [pulse] 寒星道雪深柱阵：平均雪深 36.4 cm，最浅 32 cm（S7）、最深 42 cm（S12）；低于 20 cm 的桩段 0 段、低于 30 cm 的 0 段；需压雪 3 段。
+  [pulse] 雪狐径雪深柱阵：平均雪深 28.2 cm，最浅 24 cm（S1）、最深 32 cm（S6）；低于 20 cm 的桩段 0 段、低于 30 cm 的 8 段；需压雪 2 段。
+  [pulse] 鹰嘴崖雪深柱阵：平均雪深 33.7 cm，最浅 18 cm（S2）、最深 40 cm（S9）；低于 20 cm 的桩段 1 段、低于 30 cm 的 2 段；需压雪 5 段。
+  [pulse] 雾凇岭雪深柱阵：平均雪深 34.5 cm，最浅 31 cm（S5）、最深 38 cm（S1）；低于 20 cm 的桩段 0 段、低于 30 cm 的 0 段；需压雪 4 段。
+  [pulse] 极光道雪深柱阵：平均雪深 38.3 cm，最浅 33 cm（S10）、最深 44 cm（S3）；低于 20 cm 的桩段 0 段、低于 30 cm 的 0 段；需压雪 2 段。
+  [vane] 白桦径风矢场：平均风速 6.6 m/s、最大风速 8.1 m/s（S5，北风）；≥ 9.0 m/s 的桩段 0 段、≥ 12.0 m/s 的 0 段；最弱 5.2 m/s（S1）。
+  [vane] 云杉道风矢场：平均风速 6.5 m/s、最大风速 8.4 m/s（S5，东北风）；≥ 9.0 m/s 的桩段 0 段、≥ 12.0 m/s 的 0 段；最弱 4.8 m/s（S1）。
+  [vane] 松针坡风矢场：平均风速 5.8 m/s、最大风速 7.2 m/s（S6，东南风）；≥ 9.0 m/s 的桩段 0 段、≥ 12.0 m/s 的 0 段；最弱 4.2 m/s（S1）。
+  [vane] 寒星道风矢场：平均风速 8.1 m/s、最大风速 12.0 m/s（S5，南风）；≥ 9.0 m/s 的桩段 4 段、≥ 12.0 m/s 的 1 段；最弱 5.6 m/s（S1）。
+  [vane] 雪狐径风矢场：平均风速 7.3 m/s、最大风速 9.4 m/s（S9，西南风）；≥ 9.0 m/s 的桩段 2 段、≥ 12.0 m/s 的 0 段；最弱 4.5 m/s（S1）。
+  [vane] 鹰嘴崖风矢场：平均风速 8.4 m/s、最大风速 13.6 m/s（S4，西南风）；≥ 9.0 m/s 的桩段 3 段、≥ 12.0 m/s 的 1 段；最弱 6.2 m/s（S1）。
+  [vane] 雾凇岭风矢场：平均风速 8.0 m/s、最大风速 12.1 m/s（S5，西北风）；≥ 9.0 m/s 的桩段 3 段、≥ 12.0 m/s 的 1 段；最弱 5.8 m/s（S1）。
+  [vane] 极光道风矢场：平均风速 7.3 m/s、最大风速 9.4 m/s（S9，西风）；≥ 9.0 m/s 的桩段 2 段、≥ 12.0 m/s 的 0 段；最弱 5.0 m/s（S1）。
+  [ledger] 白桦径巡检台账：安全率 83.3%（安全 10/12），判定「可开放」；高风险 0 段、注意 2 段、需压雪 2 段；平均雪深 40.3 cm。
+  [ledger] 云杉道巡检台账：安全率 50.0%（安全 6/12），判定「整改后可开放」；高风险 0 段、注意 6 段、需压雪 3 段；平均雪深 38.3 cm。
+  [ledger] 松针坡巡检台账：安全率 83.3%（安全 10/12），判定「可开放」；高风险 0 段、注意 2 段、需压雪 2 段；平均雪深 42.4 cm。
+  [ledger] 寒星道巡检台账：安全率 41.7%（安全 5/12），判定「暂缓开放」；高风险 1 段、注意 6 段、需压雪 3 段；平均雪深 36.4 cm。
+  [ledger] 雪狐径巡检台账：安全率 25.0%（安全 3/12），判定「整改后可开放」；高风险 0 段、注意 9 段、需压雪 2 段；平均雪深 28.2 cm。
+  [ledger] 鹰嘴崖巡检台账：安全率 25.0%（安全 3/12），判定「暂缓开放」；高风险 5 段、注意 4 段、需压雪 5 段；平均雪深 33.7 cm。
+  [ledger] 雾凇岭巡检台账：安全率 25.0%（安全 3/12），判定「暂缓开放」；高风险 2 段、注意 7 段、需压雪 4 段；平均雪深 34.5 cm。
+  [ledger] 极光道巡检台账：安全率 25.0%（安全 3/12），判定「整改后可开放」；高风险 0 段、注意 9 段、需压雪 2 段；平均雪深 38.3 cm。
+
+【tooltip / focus-note 样例】
+  t1-s4: title=白桦径 · S4 · 300–400 m ｜ l1=海拔 1657 m · 坡度 17.7° · 雪深 46 cm ｜ l2=硬度 79 · 风速 7.4 m/s（北风） · 能见度 1.8 km ｜ l3=风险：注意 · 需压雪：是
+  t6-s2: title=鹰嘴崖 · S2 · 100–200 m ｜ l1=海拔 1846 m · 坡度 21.8° · 雪深 18 cm ｜ l2=硬度 76 · 风速 7.5 m/s（西南风） · 能见度 1.9 km ｜ l3=风险：高风险 · 需压雪：是
+  t6-s5: title=鹰嘴崖 · S5 · 400–500 m ｜ l1=海拔 1702 m · 坡度 26.6° · 雪深 29 cm ｜ l2=硬度 79 · 风速 8.8 m/s（西南风） · 能见度 1.3 km ｜ l3=风险：高风险 · 需压雪：是
+  t7-s7: title=雾凇岭 · S7 · 600–700 m ｜ l1=海拔 1544 m · 坡度 19.3° · 雪深 35 cm ｜ l2=硬度 68 · 风速 7.2 m/s（西风） · 能见度 0.8 km ｜ l3=风险：高风险 · 需压雪：否
+  focus-note[t1] = 白桦径 · 关注段 S4（注意）：坡度 17.7° · 雪深 46 cm · 风速 7.4 m/s
+  focus-note[t2] = 云杉道 · 关注段 S3（注意）：坡度 20.8° · 雪深 42 cm · 风速 6.6 m/s
+  focus-note[t3] = 松针坡 · 关注段 S3（注意）：坡度 15.6° · 雪深 50 cm · 风速 5.8 m/s
+  focus-note[t4] = 寒星道 · 关注段 S5（高风险）：坡度 24.2° · 雪深 34 cm · 风速 12.0 m/s
+  focus-note[t5] = 雪狐径 · 关注段 S1（注意）：坡度 8.0° · 雪深 24 cm · 风速 4.5 m/s
+  focus-note[t6] = 鹰嘴崖 · 关注段 S2（高风险）：坡度 21.8° · 雪深 18 cm · 风速 7.5 m/s
+  focus-note[t7] = 雾凇岭 · 关注段 S5（高风险）：坡度 23.3° · 雪深 31 cm · 风速 12.1 m/s
+  focus-note[t8] = 极光道 · 关注段 S2（注意）：坡度 18.8° · 雪深 42 cm · 风速 5.8 m/s
+
+【96 条原始读数与派生】
+  t1-s1: elev=1740m slope=11.9° snow=42cm hard=56 wind=5.2m/s dir=338° vis=2.4km → 安全 groom=否
+  t1-s2: elev=1716m slope=14.6° snow=45cm hard=60 wind=6.1m/s dir=350° vis=2.2km → 安全 groom=否
+  t1-s3: elev=1688m slope=16.7° snow=48cm hard=64 wind=6.8m/s dir=23° vis=2.0km → 安全 groom=否
+  t1-s4: elev=1657m slope=17.7° snow=46cm hard=79 wind=7.4m/s dir=22° vis=1.8km → 注意 groom=是
+  t1-s5: elev=1626m slope=16.7° snow=44cm hard=62 wind=8.1m/s dir=15° vis=1.7km → 安全 groom=否
+  t1-s6: elev=1598m slope=15.1° snow=41cm hard=58 wind=7.7m/s dir=8° vis=1.6km → 安全 groom=否
+  t1-s7: elev=1572m slope=13.5° snow=38cm hard=66 wind=6.9m/s dir=5° vis=1.5km → 安全 groom=否
+  t1-s8: elev=1549m slope=12.4° snow=36cm hard=81 wind=6.3m/s dir=350° vis=1.6km → 注意 groom=是
+  t1-s9: elev=1527m slope=13.0° snow=35cm hard=63 wind=5.8m/s dir=338° vis=1.8km → 安全 groom=否
+  t1-s10: elev=1503m slope=13.5° snow=34cm hard=57 wind=5.5m/s dir=20° vis=2.0km → 安全 groom=否
+  t1-s11: elev=1479m slope=14.0° snow=36cm hard=59 wind=6.2m/s dir=45° vis=2.2km → 安全 groom=否
+  t1-s12: elev=1453m slope=14.6° snow=39cm hard=61 wind=7.0m/s dir=23° vis=2.5km → 安全 groom=否
+  t2-s1: elev=1826m slope=15.6° snow=36cm hard=54 wind=4.8m/s dir=45° vis=2.0km → 安全 groom=否
+  t2-s2: elev=1796m slope=18.3° snow=39cm hard=58 wind=5.5m/s dir=50° vis=1.9km → 安全 groom=否
+  t2-s3: elev=1760m slope=20.8° snow=42cm hard=63 wind=6.6m/s dir=67° vis=1.7km → 注意 groom=否
+  t2-s4: elev=1721m slope=21.8° snow=44cm hard=67 wind=7.9m/s dir=68° vis=1.6km → 注意 groom=否
+  t2-s5: elev=1683m slope=20.3° snow=43cm hard=60 wind=8.4m/s dir=60° vis=1.5km → 注意 groom=否
+  t2-s6: elev=1647m slope=18.8° snow=41cm hard=80 wind=7.6m/s dir=45° vis=1.4km → 注意 groom=是
+  t2-s7: elev=1615m slope=17.2° snow=38cm hard=64 wind=6.8m/s dir=30° vis=1.5km → 安全 groom=否
+  t2-s8: elev=1584m slope=16.7° snow=36cm hard=78 wind=6.1m/s dir=23° vis=1.7km → 注意 groom=是
+  t2-s9: elev=1554m slope=17.2° snow=35cm hard=61 wind=5.7m/s dir=45° vis=1.8km → 安全 groom=否
+  t2-s10: elev=1522m slope=17.7° snow=34cm hard=56 wind=5.4m/s dir=67° vis=1.9km → 安全 groom=否
+  t2-s11: elev=1490m slope=18.3° snow=35cm hard=84 wind=6.0m/s dir=68° vis=2.0km → 注意 groom=是
+  t2-s12: elev=1457m slope=18.3° snow=37cm hard=62 wind=6.7m/s dir=50° vis=2.1km → 安全 groom=否
+  t3-s1: elev=1689m slope=12.4° snow=45cm hard=58 wind=4.2m/s dir=90° vis=2.6km → 安全 groom=否
+  t3-s2: elev=1666m slope=14.0° snow=47cm hard=62 wind=5.0m/s dir=95° vis=2.4km → 安全 groom=否
+  t3-s3: elev=1639m slope=15.6° snow=50cm hard=79 wind=5.8m/s dir=110° vis=2.2km → 注意 groom=是
+  t3-s4: elev=1610m slope=17.2° snow=48cm hard=66 wind=6.4m/s dir=88° vis=2.0km → 安全 groom=否
+  t3-s5: elev=1580m slope=16.2° snow=46cm hard=60 wind=6.9m/s dir=100° vis=1.9km → 安全 groom=否
+  t3-s6: elev=1552m slope=14.6° snow=43cm hard=64 wind=7.2m/s dir=120° vis=1.8km → 安全 groom=否
+  t3-s7: elev=1527m slope=13.5° snow=40cm hard=68 wind=6.5m/s dir=135° vis=1.7km → 安全 groom=否
+  t3-s8: elev=1504m slope=12.4° snow=38cm hard=72 wind=5.9m/s dir=112° vis=1.8km → 安全 groom=否
+  t3-s9: elev=1482m slope=12.4° snow=37cm hard=82 wind=5.4m/s dir=98° vis=2.0km → 注意 groom=是
+  t3-s10: elev=1460m slope=13.0° snow=36cm hard=59 wind=4.9m/s dir=85° vis=2.2km → 安全 groom=否
+  t3-s11: elev=1436m slope=13.5° snow=38cm hard=61 wind=5.5m/s dir=92° vis=2.4km → 安全 groom=否
+  t3-s12: elev=1412m slope=13.5° snow=41cm hard=63 wind=6.2m/s dir=105° vis=2.6km → 安全 groom=否
+  t4-s1: elev=1867m slope=15.1° snow=41cm hard=60 wind=5.6m/s dir=135° vis=1.8km → 安全 groom=否
+  t4-s2: elev=1837m slope=17.7° snow=39cm hard=64 wind=6.4m/s dir=140° vis=1.6km → 安全 groom=否
+  t4-s3: elev=1803m slope=20.3° snow=37cm hard=81 wind=9.2m/s dir=128° vis=1.5km → 注意 groom=是
+  t4-s4: elev=1763m slope=23.3° snow=35cm hard=68 wind=7.8m/s dir=150° vis=1.0km → 注意 groom=否
+  t4-s5: elev=1719m slope=24.2° snow=34cm hard=82 wind=12.0m/s dir=160° vis=1.4km → 高风险 groom=是
+  t4-s6: elev=1676m slope=22.3° snow=33cm hard=66 wind=8.4m/s dir=145° vis=1.1km → 注意 groom=否
+  t4-s7: elev=1637m slope=20.3° snow=32cm hard=79 wind=7.6m/s dir=138° vis=1.2km → 注意 groom=是
+  t4-s8: elev=1601m slope=18.8° snow=33cm hard=62 wind=7.0m/s dir=125° vis=1.4km → 安全 groom=否
+  t4-s9: elev=1569m slope=17.2° snow=35cm hard=58 wind=9.5m/s dir=132° vis=1.5km → 注意 groom=否
+  t4-s10: elev=1538m slope=16.7° snow=37cm hard=55 wind=6.6m/s dir=148° vis=1.6km → 安全 groom=否
+  t4-s11: elev=1508m slope=16.7° snow=39cm hard=57 wind=10.1m/s dir=155° vis=1.7km → 注意 groom=否
+  t4-s12: elev=1477m slope=18.3° snow=42cm hard=61 wind=7.2m/s dir=140° vis=1.9km → 安全 groom=否
+  t5-s1: elev=1653m slope=8.0° snow=24cm hard=79 wind=4.5m/s dir=180° vis=2.0km → 注意 groom=是
+  t5-s2: elev=1638m slope=9.1° snow=26cm hard=58 wind=5.2m/s dir=190° vis=1.8km → 注意 groom=否
+  t5-s3: elev=1621m slope=10.2° snow=28cm hard=63 wind=9.1m/s dir=170° vis=1.7km → 注意 groom=否
+  t5-s4: elev=1603m slope=10.8° snow=30cm hard=67 wind=6.0m/s dir=200° vis=1.6km → 安全 groom=否
+  t5-s5: elev=1583m slope=11.3° snow=31cm hard=71 wind=6.7m/s dir=185° vis=1.5km → 安全 groom=否
+  t5-s6: elev=1563m slope=11.9° snow=32cm hard=80 wind=7.4m/s dir=175° vis=1.4km → 注意 groom=是
+  t5-s7: elev=1542m slope=11.3° snow=30cm hard=66 wind=8.0m/s dir=165° vis=1.3km → 安全 groom=否
+  t5-s8: elev=1523m slope=10.8° snow=29cm hard=62 wind=8.6m/s dir=195° vis=1.2km → 注意 groom=否
+  t5-s9: elev=1504m slope=10.2° snow=28cm hard=57 wind=9.4m/s dir=205° vis=1.1km → 注意 groom=否
+  t5-s10: elev=1486m slope=10.8° snow=27cm hard=54 wind=8.8m/s dir=188° vis=1.4km → 注意 groom=否
+  t5-s11: elev=1466m slope=11.3° snow=26cm hard=56 wind=7.1m/s dir=172° vis=1.5km → 注意 groom=否
+  t5-s12: elev=1446m slope=11.9° snow=27cm hard=60 wind=6.3m/s dir=178° vis=1.6km → 注意 groom=否
+  t6-s1: elev=1883m slope=18.8° snow=36cm hard=70 wind=6.2m/s dir=225° vis=2.2km → 安全 groom=否
+  t6-s2: elev=1846m slope=21.8° snow=18cm hard=76 wind=7.5m/s dir=230° vis=1.9km → 高风险 groom=是
+  t6-s3: elev=1803m slope=25.2° snow=33cm hard=81 wind=8.4m/s dir=215° vis=1.7km → 注意 groom=是
+  t6-s4: elev=1753m slope=27.5° snow=31cm hard=83 wind=13.6m/s dir=240° vis=1.4km → 高风险 groom=是
+  t6-s5: elev=1702m slope=26.6° snow=29cm hard=79 wind=8.8m/s dir=225° vis=1.3km → 高风险 groom=是
+  t6-s6: elev=1655m slope=24.2° snow=32cm hard=87 wind=7.9m/s dir=210° vis=1.6km → 高风险 groom=是
+  t6-s7: elev=1612m slope=21.8° snow=35cm hard=72 wind=9.3m/s dir=200° vis=1.5km → 注意 groom=否
+  t6-s8: elev=1574m slope=19.8° snow=38cm hard=68 wind=7.0m/s dir=225° vis=0.7km → 高风险 groom=否
+  t6-s9: elev=1539m slope=18.8° snow=40cm hard=65 wind=6.6m/s dir=235° vis=1.5km → 安全 groom=否
+  t6-s10: elev=1506m slope=18.3° snow=39cm hard=62 wind=9.6m/s dir=240° vis=1.4km → 注意 groom=否
+  t6-s11: elev=1473m slope=17.7° snow=37cm hard=60 wind=8.2m/s dir=250° vis=1.6km → 安全 groom=否
+  t6-s12: elev=1439m slope=20.3° snow=36cm hard=66 wind=7.3m/s dir=230° vis=1.8km → 注意 groom=否
+  t7-s1: elev=1767m slope=15.1° snow=38cm hard=62 wind=5.8m/s dir=270° vis=1.8km → 安全 groom=否
+  t7-s2: elev=1737m slope=17.7° snow=36cm hard=66 wind=6.6m/s dir=280° vis=1.6km → 安全 groom=否
+  t7-s3: elev=1703m slope=20.3° snow=34cm hard=80 wind=11.9m/s dir=265° vis=1.5km → 注意 groom=是
+  t7-s4: elev=1664m slope=22.3° snow=32cm hard=70 wind=7.4m/s dir=290° vis=1.4km → 注意 groom=否
+  t7-s5: elev=1622m slope=23.3° snow=31cm hard=74 wind=12.1m/s dir=300° vis=1.3km → 高风险 groom=否
+  t7-s6: elev=1581m slope=21.3° snow=33cm hard=82 wind=8.0m/s dir=275° vis=1.4km → 注意 groom=是
+  t7-s7: elev=1544m slope=19.3° snow=35cm hard=68 wind=7.2m/s dir=260° vis=0.8km → 高风险 groom=否
+  t7-s8: elev=1510m slope=17.7° snow=37cm hard=79 wind=6.8m/s dir=285° vis=1.5km → 注意 groom=是
+  t7-s9: elev=1479m slope=17.2° snow=36cm hard=64 wind=9.5m/s dir=295° vis=1.3km → 注意 groom=否
+  t7-s10: elev=1448m slope=16.7° snow=34cm hard=60 wind=6.1m/s dir=310° vis=0.9km → 注意 groom=否
+  t7-s11: elev=1418m slope=16.7° snow=33cm hard=58 wind=7.0m/s dir=272° vis=1.4km → 安全 groom=否
+  t7-s12: elev=1387m slope=18.3° snow=35cm hard=81 wind=7.7m/s dir=282° vis=1.6km → 注意 groom=是
+  t8-s1: elev=1806m slope=16.2° snow=40cm hard=56 wind=5.0m/s dir=338° vis=2.4km → 安全 groom=否
+  t8-s2: elev=1774m slope=18.8° snow=42cm hard=79 wind=5.8m/s dir=337° vis=2.2km → 注意 groom=是
+  t8-s3: elev=1738m slope=21.3° snow=44cm hard=66 wind=6.5m/s dir=315° vis=2.0km → 注意 groom=否
+  t8-s4: elev=1697m slope=23.3° snow=43cm hard=70 wind=9.1m/s dir=300° vis=1.8km → 注意 groom=否
+  t8-s5: elev=1653m slope=24.2° snow=41cm hard=62 wind=7.8m/s dir=337° vis=1.7km → 注意 groom=否
+  t8-s6: elev=1610m slope=22.3° snow=38cm hard=68 wind=7.2m/s dir=338° vis=1.3km → 注意 groom=否
+  t8-s7: elev=1571m slope=20.3° snow=36cm hard=60 wind=8.6m/s dir=315° vis=1.6km → 注意 groom=否
+  t8-s8: elev=1536m slope=18.3° snow=35cm hard=81 wind=6.4m/s dir=300° vis=1.8km → 注意 groom=是
+  t8-s9: elev=1504m slope=17.2° snow=34cm hard=58 wind=9.4m/s dir=270° vis=2.0km → 注意 groom=否
+  t8-s10: elev=1473m slope=16.7° snow=33cm hard=54 wind=6.8m/s dir=290° vis=1.4km → 安全 groom=否
+  t8-s11: elev=1443m slope=16.7° snow=35cm hard=57 wind=8.8m/s dir=315° vis=1.7km → 安全 groom=否
+  t8-s12: elev=1409m slope=20.8° snow=38cm hard=63 wind=6.1m/s dir=300° vis=2.2km → 注意 groom=否

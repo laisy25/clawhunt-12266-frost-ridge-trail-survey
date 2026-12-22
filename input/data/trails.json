@@ -1,0 +1,100 @@
+{
+  "trails": [
+    {
+      "id": "t1",
+      "name": "白桦径",
+      "en": "Birch Run",
+      "aspect": "北",
+      "aspect_deg": 0,
+      "ranger": "沈知夏",
+      "top_m": 1750,
+      "bottom_m": 1440,
+      "length_m": 1200,
+      "note": "北坡林间缓坡，压雪后雪面均匀，适合作为开板首日的热身道。"
+    },
+    {
+      "id": "t2",
+      "name": "云杉道",
+      "en": "Spruce Line",
+      "aspect": "东北",
+      "aspect_deg": 45,
+      "ranger": "陆青禾",
+      "top_m": 1840,
+      "bottom_m": 1440,
+      "length_m": 1200,
+      "note": "东北向长坡，中段坡度抬升，雪深充足但硬度偏高，需要多跑两趟压雪车。"
+    },
+    {
+      "id": "t3",
+      "name": "松针坡",
+      "en": "Pine Needle",
+      "aspect": "东",
+      "aspect_deg": 90,
+      "ranger": "顾行舟",
+      "top_m": 1700,
+      "bottom_m": 1400,
+      "length_m": 1200,
+      "note": "东坡向阳，雪面稳定、风小，是八条道里雪况最省心的一条。"
+    },
+    {
+      "id": "t4",
+      "name": "寒星道",
+      "en": "Cold Star",
+      "aspect": "东南",
+      "aspect_deg": 135,
+      "ranger": "苏未晚",
+      "top_m": 1880,
+      "bottom_m": 1460,
+      "length_m": 1200,
+      "note": "东南向陡坡，横风与低能见度叠加，复测后仍有 1 段高风险。"
+    },
+    {
+      "id": "t5",
+      "name": "雪狐径",
+      "en": "Snow Fox",
+      "aspect": "南",
+      "aspect_deg": 180,
+      "ranger": "江照野",
+      "top_m": 1660,
+      "bottom_m": 1435,
+      "length_m": 1200,
+      "note": "南坡短道，坡度最缓，但整体雪深偏薄，需补雪后再开放。"
+    },
+    {
+      "id": "t6",
+      "name": "鹰嘴崖",
+      "en": "Eagle Crag",
+      "aspect": "西南",
+      "aspect_deg": 225,
+      "ranger": "韩渡",
+      "top_m": 1900,
+      "bottom_m": 1420,
+      "length_m": 1200,
+      "note": "西南向崖壁道，最陡、风最大，也是本次巡检高风险最集中的雪道。"
+    },
+    {
+      "id": "t7",
+      "name": "雾凇岭",
+      "en": "Rime Ridge",
+      "aspect": "西",
+      "aspect_deg": 270,
+      "ranger": "温以宁",
+      "top_m": 1780,
+      "bottom_m": 1370,
+      "length_m": 1200,
+      "note": "西坡雾凇带，能见度与横风波动明显，雾段需设警示旗。"
+    },
+    {
+      "id": "t8",
+      "name": "极光道",
+      "en": "Aurora Track",
+      "aspect": "西北",
+      "aspect_deg": 315,
+      "ranger": "程雪见",
+      "top_m": 1820,
+      "bottom_m": 1390,
+      "length_m": 1200,
+      "note": "西北向长坡，坡度变化大但雪深与雪面状态良好，整改后可开放。"
+    }
+  ]
+}

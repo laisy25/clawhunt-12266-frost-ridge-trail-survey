@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self' data:">
+<title>霜岭雪道巡检志 · 2026 开板前 96 段雪况与风险清查</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-view="trail" data-trail="t1" data-seg="" data-animating="false" data-anim-t="1" data-playing="false" data-ready="false">
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="masthead">
+  <div class="mast-top">
+    <span class="brand">霜岭雪场 · FROST RIDGE</span>
+    <span class="mast-meta">2026–27 雪季 · 巡检编号 FR-SURVEY-2026 · 虚构数据</span>
+  </div>
+  <div class="mast-main">
+    <div class="mast-title">
+      <p class="kicker">开板前雪况与风险清查 · 8 条雪道 × 12 个桩段 = 96 段</p>
+      <h1>霜岭雪道巡检志</h1>
+      <p class="sub">2026 开板前 96 段雪况与风险清查</p>
+    </div>
+    <div class="mast-seal" aria-hidden="true"><span>雪</span><span>巡</span></div>
+  </div>
+</header>
+
+<section class="kpis" aria-label="六项关键读数">
+  <article class="kpi"><span class="kpi-label">可开放雪道</span><span class="kpi-value" data-testid="kpi-open"></span><span class="kpi-sub" data-testid="kpi-open-sub"></span></article>
+  <article class="kpi"><span class="kpi-label">高风险桩段</span><span class="kpi-value" data-testid="kpi-high"></span><span class="kpi-sub" data-testid="kpi-high-sub"></span></article>
+  <article class="kpi"><span class="kpi-label">安全桩段</span><span class="kpi-value" data-testid="kpi-safe"></span><span class="kpi-sub" data-testid="kpi-safe-sub"></span></article>
+  <article class="kpi"><span class="kpi-label">需压雪桩段</span><span class="kpi-value" data-testid="kpi-groom"></span><span class="kpi-sub" data-testid="kpi-groom-sub"></span></article>
+  <article class="kpi"><span class="kpi-label">平均雪深</span><span class="kpi-value" data-testid="kpi-snow"></span><span class="kpi-sub" data-testid="kpi-snow-sub"></span></article>
+  <article class="kpi"><span class="kpi-label">最大风速</span><span class="kpi-value" data-testid="kpi-wind"></span><span class="kpi-sub" data-testid="kpi-wind-sub"></span></article>
+</section>
+
+<main id="main" class="layout">
+  <section class="chart-card" aria-labelledby="chart-heading">
+    <div class="card-head">
+      <div class="card-head-main">
+        <p class="eyebrow" data-testid="view-eyebrow">视图 1 / 5</p>
+        <h2 id="chart-heading" data-testid="chart-title">雪道图 · 白桦径</h2>
+        <p class="chart-sub" data-testid="view-subtitle"></p>
+        <p id="chart-desc" class="sr-only"></p>
+      </div>
+      <p class="live" data-testid="live-status" role="status" aria-live="polite"></p>
+    </div>
+
+    <div class="controls">
+      <div class="view-tabs" data-testid="view-tabs" role="tablist" aria-label="五种视图"></div>
+      <div class="trail-row">
+        <div class="trail-group" data-testid="trail-group" role="radiogroup" aria-label="八条雪道"></div>
+        <div class="play-group">
+          <button type="button" class="btn play" data-testid="play-toggle" aria-pressed="false">▶ 巡完全程</button>
+          <label class="speed-label">速度
+            <select data-testid="speed-select" aria-label="播放速度">
+              <option value="0.5">0.5×</option>
+              <option value="1" selected>1×</option>
+              <option value="2">2×</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div class="chart-wrap" data-testid="chart-wrap" tabindex="0" role="group" aria-label="雪道巡检图：左右方向键换雪道，1–5 切视图，空格或 P 播放暂停，Esc 取消已选桩段">
+      <svg id="chart" data-testid="chart" role="img" aria-labelledby="chart-heading chart-desc" viewBox="0 0 900 420" width="900" height="420">
+        <g id="static-layers"></g>
+        <g id="band-layer"></g>
+        <g id="seg-layer"></g>
+        <g id="mark-layer"></g>
+        <g id="ring-layer"></g>
+        <g id="label-layer"></g>
+      </svg>
+      <div class="tooltip" data-testid="tooltip" role="tooltip" hidden>
+        <div class="tt-title"></div>
+        <div class="tt-l1"></div>
+        <div class="tt-l2"></div>
+        <div class="tt-l3"></div>
+      </div>
+      <div class="toast" data-testid="toast" role="status" aria-live="polite" hidden></div>
+    </div>
+
+    <div class="chart-foot">
+      <p class="hint" data-testid="view-hint"></p>
+      <p class="insight" data-testid="insight"></p>
+    </div>
+
+    <div class="legend" data-testid="legend" role="group" aria-label="十二个桩段（可点选，再点取消）"></div>
+  </section>
+
+  <aside class="rail">
+    <section class="panel" data-testid="trail-detail">
+      <h3 class="panel-title">雪道档案</h3>
+      <div class="panel-head"><span class="panel-name" data-testid="trail-name"></span><span class="chip" data-testid="trail-chip"></span></div>
+      <p class="tag" data-testid="trail-tag"></p>
+      <p class="blurb" data-testid="trail-blurb"></p>
+      <div class="rows" data-testid="trail-rows"></div>
+    </section>
+
+    <section class="panel" data-testid="seg-detail">
+      <h3 class="panel-title">桩段档案</h3>
+      <div class="panel-head"><span class="panel-name" data-testid="seg-name"></span><span class="chip" data-testid="seg-chip"></span></div>
+      <p class="def" data-testid="seg-def"></p>
+      <div class="rows" data-testid="seg-rows"></div>
+      <button type="button" class="btn ghost" data-testid="clear-seg" hidden>清除桩段</button>
+    </section>
+
+    <section class="panel export-panel">
+      <h3 class="panel-title">带走这一页</h3>
+      <div class="export-actions">
+        <button type="button" class="btn" data-testid="copy-link">复制当前链接</button>
+        <button type="button" class="btn" data-testid="export-svg">导出当前视图 SVG</button>
+        <button type="button" class="btn" data-testid="export-csv">导出数据表 CSV</button>
+      </div>
+      <p class="status" data-testid="link-status" role="status" aria-live="polite">尚未复制链接</p>
+      <p class="status" data-testid="export-status" role="status" aria-live="polite">尚未导出</p>
+      <p class="export-note">SVG 为 1200×840 自包含海报（96 枚标记 + 当前视图静态层）；CSV 为 96 行 × 12 列，与当前状态无关。</p>
+    </section>
+  </aside>
+</main>
+
+<section class="table-card" aria-labelledby="table-heading">
+  <div class="table-head">
+    <div>
+      <p class="eyebrow">原始读数与派生值</p>
+      <h2 id="table-heading">巡检数据表</h2>
+    </div>
+    <button type="button" class="btn" data-testid="table-toggle" aria-expanded="false" aria-controls="data-table-wrap">展开数据表（96 行 × 12 列）</button>
+  </div>
+  <div class="table-wrap" id="data-table-wrap" data-testid="data-table-wrap" hidden></div>
+</section>
+
+<footer class="foot">
+  <p><strong>口径</strong>：高风险 = 风速 ≥ 12.0 m/s，或能见度 ≤ 0.8 km，或雪深 &lt; 20 cm，或硬度 ≥ 85，或坡度 ≥ 22.0° 且雪深 &lt; 30 cm；注意 = 风速 ≥ 9.0 m/s，或能见度 ≤ 1.2 km，或雪深 &lt; 30 cm，或硬度 ≥ 78，或硬度 ≤ 30，或坡度 ≥ 20.0°；其余安全。需压雪 = 硬度 ≥ 78 或雪深 &lt; 25 cm。综合判定：高风险 ≥ 1 段 → 暂缓开放；否则注意 ≤ 4 且需压雪 ≤ 2 且平均雪深 ≥ 30.0 cm → 可开放；其余整改后可开放。安全率与全部均值按 1 位小数半入；排名并列同名次、后续跳号；关注段取风险最高、并列桩段序小者。</p>
+  <p><strong>来源与授权</strong>：8 条雪道、12 个桩段、96 条读数、品牌与巡检员均为原创建模虚构，不含任何真实雪场、真实测量、凭证或个人隐私；参考成品与测试为原创，MIT License（覆盖 AI 训练、评测与改写加工，详见 SOURCES.md）。由 <code>input/generate.py</code> 固定常量生成，派生值不落盘。</p>
+  <p class="foot-meta">霜岭雪场 · FROST RIDGE（虚构）· ClawHunt #12266 · 本页零构建、零网络、零第三方库，可直接以 file:// 打开。</p>
+</footer>
+
+<script src="data.js" defer></script>
+<script src="engine.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

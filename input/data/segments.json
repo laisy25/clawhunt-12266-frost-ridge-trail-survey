@@ -1,0 +1,88 @@
+{
+  "segments": [
+    {
+      "id": "s1",
+      "label": "S1",
+      "from_m": 0,
+      "to_m": 100,
+      "range": "0–100 m"
+    },
+    {
+      "id": "s2",
+      "label": "S2",
+      "from_m": 100,
+      "to_m": 200,
+      "range": "100–200 m"
+    },
+    {
+      "id": "s3",
+      "label": "S3",
+      "from_m": 200,
+      "to_m": 300,
+      "range": "200–300 m"
+    },
+    {
+      "id": "s4",
+      "label": "S4",
+      "from_m": 300,
+      "to_m": 400,
+      "range": "300–400 m"
+    },
+    {
+      "id": "s5",
+      "label": "S5",
+      "from_m": 400,
+      "to_m": 500,
+      "range": "400–500 m"
+    },
+    {
+      "id": "s6",
+      "label": "S6",
+      "from_m": 500,
+      "to_m": 600,
+      "range": "500–600 m"
+    },
+    {
+      "id": "s7",
+      "label": "S7",
+      "from_m": 600,
+      "to_m": 700,
+      "range": "600–700 m"
+    },
+    {
+      "id": "s8",
+      "label": "S8",
+      "from_m": 700,
+      "to_m": 800,
+      "range": "700–800 m"
+    },
+    {
+      "id": "s9",
+      "label": "S9",
+      "from_m": 800,
+      "to_m": 900,
+      "range": "800–900 m"
+    },
+    {
+      "id": "s10",
+      "label": "S10",
+      "from_m": 900,
+      "to_m": 1000,
+      "range": "900–1000 m"
+    },
+    {
+      "id": "s11",
+      "label": "S11",
+      "from_m": 1000,
+      "to_m": 1100,
+      "range": "1000–1100 m"
+    },
+    {
+      "id": "s12",
+      "label": "S12",
+      "from_m": 1100,
+      "to_m": 1200,
+      "range": "1100–1200 m"
+    }
+  ]
+}
