@@ -16,7 +16,7 @@
 | 3. 参考成品 | [`reference/`](reference/) | 离线单页：`index.html` + `styles.css` + `data.js`（只含原始读数/元数据/规则） + `engine.js`（模型/文案/五视图几何/海报/CSV） + `app.js`（补间/播放/键盘/深链/导出/响应式）；**零构建、零网络、零第三方库**，`file://` 直开 |
 | 4. 验收 rubric | [`rubric.md`](rubric.md) | **40 条是 / 否**：视觉与可用性 V1–V9、功能与交互 F1–F12、定量结果 Q1–Q10、来源合规与交付 S1–S5、去重与边界 D1–D4；每条含判定问题、达标条件、反例、对应测试/证据；附「验收原文 ↔ 条目 ↔ 测试」映射、注入式自检反例、边界锚点表 |
 
-附带：`tests/`（独立 oracle + 45 项离线验收 + 证据采集 + 去重 + 清单）、`evidence/`（实跑输出、截图、导出样例、去重、清单）、[`SOURCES.md`](SOURCES.md)（来源 / MIT 逐句授权 / 改写示例 / 限制）、[`LICENSE`](LICENSE)（MIT 正文 + 授权范围说明）、`identify.py`（题目指纹）。
+附带：`rubric-index.csv`（40 条 rubric 的 CSV 索引：编号/类别/级别/判定问题/达标条件/反例/对应测试，便于逐条勾选）、`tests/`（独立 oracle + 45 项离线验收 + 证据采集 + 去重 + 清单）、`evidence/`（实跑输出、截图、导出样例、去重、清单）、[`SOURCES.md`](SOURCES.md)（来源 / MIT 逐句授权 / 改写示例 / 限制）、[`LICENSE`](LICENSE)（MIT 正文 + 授权范围说明）、`identify.py`（题目指纹）。
 
 ### 目录结构
 
@@ -96,6 +96,7 @@ python -m pytest -o addopts= -q      # 45 项离线验收
 ## 四、题包结构与测试
 
 - **独立复算**：`tests/oracle.py` 只读 `input/data/`（`trails.json`、`segments.json`、`rules.json`、`meta.json`、`readings.csv`），不引用 `reference/` 的派生实现；几何、文案、档案、KPI、CSV 与 `reference/engine.js` 为双实现，任何口径改动必须两边同步。
+- **rubric 索引**：`rubric-index.csv`（UTF-8 BOM + CRLF，40 行 = V1–V9 / F1–F12 / Q1–Q10 / S1–S5 / D1–D4；列为 `编号,类别,级别,判定问题,达标条件（是）,反例（否）,对应测试/证据`）与 `rubric.md` 同源；`rubric.md` §九 另有人工条目复判示例 9 条。
 - **45 项测试**（`tests/test_story.py`）：
 
 | 层 | 项数 | 覆盖 |
@@ -164,6 +165,7 @@ python identify.py                   # 题目指纹
 - **视图 id 无交集**：本包 `trail / profile / pulse / vane / ledger`（雪道图 / 纵剖面 / 雪深柱阵 / 风矢场 / 巡检台账）。已占用：`map/radar/fall/chord/sheet`、`light/phase/cmd/seeing/log`、`menu/spectrum/recipe/axes/blind`、`network/load/flow/tide/stress`、`kiln/smoke/cycle/heat/grade`、`ring/line/calendar/range/scatter`、`race/trend/share/value/bump`、`wave/curve/spectrum/score/board`。实跑交集 = **无**。
 - **主题词 0 命中**：本包专属词（霜岭雪道、霜岭雪场、雪道巡检、FROST RIDGE、白桦径、云杉道、松针坡、寒星道、雪狐径、鹰嘴崖、雾凇岭、极光道、雪深柱阵、风矢场、压雪）在同批 `brief.md` 中 0 命中；本包 brief 亦不含他包题材词（声景/票房/潮汐/窑火/轨交/精酿/变星/宜居指数/风电场）。
 - **差异说明**：同属「图表切换过渡」客户指定场景，但数据域（雪场雪道 / 96 段雪况与风矢）、实体规模（8 道 × 12 段）、视图家族（盘山线圆点 / 海拔纵剖面 / 雪深柱阵 / 风矢场 / 验讫台账）、视觉（雪原晨光：冷调雪白 + 深湖蓝 + 松绿/琥珀/珊瑚 + 宋体标题 + 橙选中）与难度来源（连续变形的几何 + 口径边界 + 导出/移动/无障碍/工程约束）均为独立设计。
+- **无同批目录时的复跑示例**：`python identify.py` → `{"brief": "cd6aec1f…", "data": "119b36df…", "key": "…"}`（三列均为 64 位十六进制摘要）；有同批目录时 `python tests/cross_check.py --out evidence/cross-check.txt ../clawhunt-*` → 末行 `与所比对的 55 个同批题包逐字节相同文件合计 **0 个**；视图 id 交集 无；主题词命中 无`。字段与逐包明细见 `evidence/cross-check.txt` 与 `evidence/identify.txt`。
 - **结论**：逐字节相同 0 只排除「复制粘贴」；是否「同场景换皮」由验收方结合场景、数据、视图家族、视觉与难度来源判断。
 
 ---
@@ -172,7 +174,7 @@ python identify.py                   # 题目指纹
 
 - **只承诺**：Windows 11 x64 桌面 + **Chromium 151.0.7922.34**（本机实测；版本与实跑输出见 §五 与 `evidence/tests.txt`）。参考成品本身不需要 Python，任意近期桌面 Chromium 以 `file://` 打开即可。
 - **未验证、不伪造（以下环境均未跑）**：Linux / macOS、Firefox / WebKit / Safari、iOS / Android 真机、读屏器（NVDA / VoiceOver / 讲述人）、Docker 镜像内运行、云 CI。本机无对应环境，**不声称这些环境已跑过或已通过**；参考成品为纯静态 HTML/CSS/JS（无平台相关代码），预期在其他桌面 Chromium 同样运行。**验收方在 Linux/macOS 的等价核对**：`python input/generate.py --check`（不依赖浏览器与平台）、`python tests/oracle.py`（纯 Python，只读 `input/data/`）、`python tests/manifest.py --check`（纯 Python）三项均与平台无关；参考成品按 §二 最小 5 步人工核对即可，无需 Docker/云 CI。
-- **不做**：后端 / 数据库 / 账号 / 登录 / 多用户 / 实时数据 / 爬虫；第三方图表库、动画库、字体或图片；暗色主题、多语言、原生 App；真实雪场 / 真实测量；Docker / 云 CI；不把派生值预存进数据文件；不改 `input/data/*` 原始读数与 `input/design/tokens.json`。
+- **不含在交付承诺内**：Linux / macOS / Firefox / WebKit / Safari / 真机 / 读屏器 / Docker / 云 CI 的实跑与兼容性验证（本机未跑，见上）；后端 / 数据库 / 账号 / 登录 / 多用户 / 实时数据 / 爬虫；第三方图表库、动画库、字体或图片；暗色主题、多语言、原生 App；真实雪场 / 真实测量；不把派生值预存进数据文件；不改 `input/data/*` 原始读数与 `input/design/tokens.json`。
 - **证据边界**：`evidence/` 由实跑生成，截图/导出/测试输出以归档文件为准；任何「N passed」类数字只来自 `evidence/tests.txt` / `evidence/fresh-clone.txt` 的实跑原文。
 - **文档边界**：`brief.md` / `rubric.md` / `input/` 文档不写投标、报价、内部评审或平台投标话术；仅保留题号 `ClawHunt #12266` 与 MIT 授权信息。
 
