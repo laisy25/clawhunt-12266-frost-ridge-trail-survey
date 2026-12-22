@@ -25,3 +25,12 @@ $ python -m pytest -p no:asyncio -o addopts= -q
 - 全新 clone 在干净目录中复算一致、设计稿逐字节一致、清单一致，45 项离线验收全部通过（45 passed in 122.22s）。
 - 仅承诺 Windows 11 + Chromium 151 桌面（本机）；Linux/macOS/Firefox/WebKit/真机/读屏器/Docker/云 CI 未跑、不伪造（见 README §七、SOURCES §8）。
 - 后续提交仅追加本文件与 README §九 基线说明/摘要，不改代码、数据、测试与断言；最终清单以最终提交的 evidence/MANIFEST.sha256 与 `python tests/manifest.py --check` 为准。
+
+## 最终提交复核（clone 3，HEAD 67eb1f0；仅 README/摘要/本文件相对基线追加）
+$ git clone --depth 1 <repo> tmp/clone3/clawhunt-12266  → HEAD=67eb1f0
+$ python input/generate.py --check        → ✅ 复算一致：6 个文件逐字节相同（96 条原始读数）
+$ python input/design/make_design.py --check → [ok] 设计稿与参考成品默认视图逐字节一致（2 个文件）
+$ python tests/manifest.py --check        → [ok] MANIFEST.sha256 与磁盘一致（55 个文件）
+$ python -m pytest -p no:asyncio -o addopts= -q -k "evidence_bundle or four_parts or identify_and_cross or readme_commands or rubric or sources_license or design_assets"
+  → 7 passed, 38 deselected in 5.11s
+（代码/数据/测试/断言自基线 a26bcf0 未变；全量 45 passed 见上；本文件为实跑输出，不入 MANIFEST。）
