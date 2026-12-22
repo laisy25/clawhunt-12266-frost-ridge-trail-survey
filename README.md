@@ -188,7 +188,7 @@ python identify.py                   # 题目指纹
 
 ## 九、交付验证基线
 
-- **基线 commit**：见 `git log -1` / `evidence/fresh-clone.txt` 记录（代码、数据、测试、题面与设计稿定稿提交）；其后仅追加 `evidence/fresh-clone.txt`、README 基线说明等证据/文档，不再改代码/数据/断言。
-- **MANIFEST**：`evidence/MANIFEST.sha256` 覆盖除忽略项外的全部文件；`python tests/manifest.py --check` 通过。
-- **fresh clone**：`git clone` 到仓库外空目录后 `generate.py --check` ✓、`make_design.py --check` ✓、`manifest.py --check` ✓、`pytest -o addopts= -q` → **45 passed**（见 `evidence/fresh-clone.txt`）。
+- **基线 commit**：`a26bcf0`（`main`；含题包、45 项测试、证据与 `.gitattributes` 行尾约定）；其后仅追加 `evidence/fresh-clone.txt` 与本节基线说明，不改代码/数据/测试/断言。
+- **MANIFEST**：基线 `evidence/MANIFEST.sha256` 覆盖 **55** 个文件（除 `.git`/缓存/`tmp`/实跑输出 `tests.txt`、`fresh-clone.txt`/清单自身），其 SHA-256 = `810e8512c473eae3cee33fd26cb80a9ce3a0344658824e5a5d874cfd8f026d0a`；`python tests/manifest.py --check` 通过。最终提交的清单以 `evidence/MANIFEST.sha256` 与 `--check` 为准（基线之后仅 README/摘要文字变化，重算后可复核）。
+- **fresh clone**：`git clone --depth 1` 到仓库外全新目录（`…/tmp/clone/clawhunt-12266`）后：`generate.py --check` ✓（6 文件）、`make_design.py --check` ✓（2 文件）、`manifest.py --check` ✓（55 文件）、`oracle.py` ✓、`pytest -p no:asyncio -o addopts= -q` → **45 passed in 122.22s**；原文见 `evidence/fresh-clone.txt`。
 - **未验证环境**：见 §七；不伪造跨环境实跑。

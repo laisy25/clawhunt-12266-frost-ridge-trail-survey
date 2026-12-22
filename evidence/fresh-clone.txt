@@ -1,1 +1,27 @@
-fresh clone 实跑原文见本文件；占位行仅用于首次提交前的自检，随后由 fresh clone 实跑覆盖。
+霜岭雪道巡检志 · fresh clone 复核记录
+========================================================================
+仓库：https://github.com/laisy25/clawhunt-12266-frost-ridge-trail-survey （public）
+方式：git clone --depth 1 到仓库外全新目录 tmp/clone/clawhunt-12266（Windows 11 x64；本机既有 Python 3.14 + pytest 9.2 + Playwright 1.62 + Chromium 151 + Pillow 12.1；无额外环境变量；无网络依赖）
+时间：2026-12-22 23:18:43（本机）
+基线 commit：a26bcf0b2c818f5607830a63872085ad5247ae5d
+基线 MANIFEST.sha256 的 SHA-256：810e8512c473eae3cee33fd26cb80a9ce3a0344658824e5a5d874cfd8f026d0a（55 文件清单；--check 通过）
+
+## 复算 / 设计稿 / 清单 / oracle（clone 内实跑）
+$ python input/generate.py --check
+  ✅ 复算一致：6 个文件逐字节相同（96 条原始读数）
+$ python input/design/make_design.py --check
+  [ok] 设计稿与参考成品默认视图逐字节一致（2 个文件）
+$ python tests/manifest.py --check
+  [ok] MANIFEST.sha256 与磁盘一致（55 个文件）
+$ python tests/oracle.py
+  （正常输出：六 KPI、8 道、12 段、边界、40 条看点、96 条读数；只读 input/data/）
+
+## 全量离线验收（clone 内实跑）
+$ python -m pytest -p no:asyncio -o addopts= -q
+  .............................................                            [100%]
+  45 passed in 122.22s (0:02:02)
+
+## 结论
+- 全新 clone 在干净目录中复算一致、设计稿逐字节一致、清单一致，45 项离线验收全部通过（45 passed in 122.22s）。
+- 仅承诺 Windows 11 + Chromium 151 桌面（本机）；Linux/macOS/Firefox/WebKit/真机/读屏器/Docker/云 CI 未跑、不伪造（见 README §七、SOURCES §8）。
+- 后续提交仅追加本文件与 README §九 基线说明/摘要，不改代码、数据、测试与断言；最终清单以最终提交的 evidence/MANIFEST.sha256 与 `python tests/manifest.py --check` 为准。

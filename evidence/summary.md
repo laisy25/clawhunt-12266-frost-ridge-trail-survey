@@ -22,7 +22,7 @@
 - 本机实跑：`python -m pytest -o addopts= -q` → **45 passed in 131.88s**（45 项：A 层 10 项题包/数据/文档/证据 + B 层 35 项离线 Playwright；原文 `evidence/tests.txt`）。
 - 独立复算：`tests/oracle.py` 只读 `input/data/`；`python tests/dump_oracle.py` 输出 `evidence/oracle.txt`（KPI、8 道、12 段、边界、40 条看点、tooltip、96 条读数）。
 - 复算/设计稿/清单/去重/指纹命令实跑见 `evidence/repro.txt`。
-- fresh clone（仓库外空目录）：`generate.py --check` ✓、`make_design.py --check` ✓、`manifest.py --check` ✓、`pytest -o addopts= -q` → **45 passed**（原文 `evidence/fresh-clone.txt`）。
+- fresh clone（仓库外空目录，基线 commit `a26bcf0`）：`generate.py --check` ✓、`make_design.py --check` ✓、`manifest.py --check` ✓、`pytest -o addopts= -q` → **45 passed in 122.22s**（原文 `evidence/fresh-clone.txt`）。
 - 证据：五视图桌面截图 + 选中态 + 手机整页 + 五视图导出 SVG + CSV + 独立渲染图；`MANIFEST.sha256` 覆盖除忽略项外全部文件，`--check` 通过。
 - 改写示例：副本中把选中橙 `#E07A3F` 改为 `#3B4FA8` 后，`generate.py --check` 仍通过、oracle 可复算、与旧色强绑定的断言按预期转红并同步后转绿（`evidence/rewrite-demo.txt`）。
 
