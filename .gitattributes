@@ -2,6 +2,8 @@
 # 全部文本文件在仓库与检出时统一 LF（Windows 检出也不会变 CRLF）：
 # 这是 `generate.py --check`、`identify.py` 指纹、`MANIFEST.sha256` 逐字节校验成立的前提。
 * text=auto eol=lf
+# CSV 保持原样：input/data/readings.csv 为 LF；evidence/export-readings.csv 按契约保留 BOM + CRLF
+*.csv -text
 *.png binary
 *.jpg binary
 *.gif binary
