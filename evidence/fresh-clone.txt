@@ -34,3 +34,10 @@ $ python tests/manifest.py --check        → [ok] MANIFEST.sha256 与磁盘一�
 $ python -m pytest -p no:asyncio -o addopts= -q -k "evidence_bundle or four_parts or identify_and_cross or readme_commands or rubric or sources_license or design_assets"
   → 7 passed, 38 deselected in 5.11s
 （代码/数据/测试/断言自基线 a26bcf0 未变；全量 45 passed 见上；本文件为实跑输出，不入 MANIFEST。）
+
+## 追加文档复核（clone 4，HEAD 55977d7；追加 rubric-index.csv 与 README 口径，不改代码/数据/测试/断言）
+$ git clone --depth 1 <repo> tmp/clone4/clawhunt-12266  → HEAD=55977d7
+$ python tests/manifest.py --check        → [ok] MANIFEST.sha256 与磁盘一致（56 个文件）
+$ python -m pytest -p no:asyncio -o addopts= -q -k "evidence_bundle or four_parts or identify_and_cross or readme_commands or rubric or sources_license or design_assets"
+  → 7 passed, 38 deselected in 5.22s
+（全量 45 passed 的 fresh clone 基线为 a26bcf0；其后仅文档/证据/索引追加，代码/数据/测试/断言未变。）
